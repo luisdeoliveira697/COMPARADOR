@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "bcvUsd": 936.3518,
   "bcvEur": 1013.25437333,
   "bcvFechaValor": "Lunes, 07 Diciembre 2026",
   "bcvSource": "bcv.org.ve",
-  "binance": 1088.5,
-  "binanceAt": "2026-12-05T22:51:43.325Z",
-  "updatedAt": "2026-12-05T22:51:43.325Z",
+  "binance": 1088.95,
+  "binanceAt": "2026-12-06T11:50:19.950Z",
+  "updatedAt": "2026-12-06T11:50:19.950Z",
   "by": "auto",
   "sources": "BCV: bcv.org.ve · Binance: Binance P2P (mediana de anuncios USDT/VES)",
-  "lastCheck": "2026-12-05T22:51:43.325Z"
+  "lastCheck": "2026-12-06T11:50:19.950Z"
 }
